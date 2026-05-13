@@ -1,0 +1,25 @@
+{
+  "name": "netspecter",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run --filter '*' dev",
+    "frontend:dev": "bun --cwd packages/frontend run dev",
+    "frontend:build": "bun --cwd packages/frontend run build",
+    "frontend:preview": "bun --cwd packages/frontend run preview",
+    "server:dev": "bun --cwd packages/server run dev",
+    "server:start": "bun --cwd packages/server run start",
+    "server:prisma:generate": "bun --cwd packages/server run prisma:generate",
+    "server:prisma:push": "bun --cwd packages/server run prisma:push"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
